@@ -1,8 +1,8 @@
 # Prepare sample v0.6.1
 
 Prepare the corrective edition with toolkit 0.17.0, standard profile 1.1.0 and edition 0.6.1
-under `DEC-033` (Proposed). Preparation only: no tag, release or deployment. It supersedes the
-unshipped 0.6.0 preparation; `v0.5.2` remains the latest published release.
+under `DEC-033` (Proposed). Preparation only: no tag, release or deployment. `v0.6.0` is the latest
+published release (2026-11-27, tag `145f0cb`, seven assets); `0.6.1` is the next edition.
 
 ## Scope
 
@@ -14,8 +14,8 @@ unshipped 0.6.0 preparation; `v0.5.2` remains the latest published release.
 - `manuscript/front-matter/title.qmd`: the book-owned Document Control `Version` row is `0.6.1`;
   the version history gains `0.6.1 | November 2026 | Reading-site phone tables and search metadata
   (toolkit 0.17.0)`. No prose change.
-- `DECISIONS.md`: `DEC-032` is superseded before approval; `DEC-033` is Proposed and awaits the
-  Owner.
+- `DECISIONS.md`: `DEC-032` is Approved (its edition `v0.6.0` published on 2026-11-27); `DEC-033`
+  is Proposed and awaits the Owner.
 - `PROJECT_STATUS.md`, `CHANGELOG.md`, `README.md` and the current pin documentation describe the
   new preparation; historical release records are unchanged.
 - No `publishing/metadata.yaml` SEO fields are needed: the 0.17.0 reading-site build derives every
@@ -45,7 +45,7 @@ reported `handbook-toolkit 0.17.0`.
 | `make check` | 16 tests OK; repository check OK (106 links); `validate-book book.yaml` OK |
 | `make full` | 16 tests OK; descriptor, reading order, references and all eight chapters and three appendices OK |
 | `make build OUTPUT=/tmp/opencode/book-017-build` | seven-file set, version `0.6.1`; 18 HTML pages; PDF 62 A4 pages; DOCX 1,296,081 B |
-| `word_wrap_audit.py book.docx .../fonts/inter` | text width 470.6 pt; 2,457 words checked; **0 split words** |
+| external helper `/home/ubuntu/ch7-recovery/audit/word_wrap_audit.py book.docx .../fonts/inter` (not in the repository) | text width 470.6 pt; 2,457 words checked; **0 split words** |
 | sitemap | 18 `<url>` entries and 18 `<lastmod>` values (6 distinct source dates) |
 | index meta description | 86 characters, the catalog summary; Chapter 1 is 152 characters |
 
@@ -55,8 +55,10 @@ The reading site carries the 0.17.0 metadata: `index.html` has `og:url` equal to
 No `publishing/metadata.yaml` SEO field was needed: the build derives the page descriptions, card,
 Open Graph/Twitter tags, JSON-LD and sitemap dates. No publication date is declared.
 
-PDF, Word and Markdown content are unchanged; the version string is the only intentional difference
-from the 0.6.0 preparation, per the hub reviews of changes `0097` and `0099`.
+Against the published `v0.6.0` assets, the PDF and Word editions add the `0.6.1` version strings and
+the new version-history row; the Markdown edition also changes its `Commit` header to the build
+commit. No other content changes; the hub reviews of changes `0097` and `0099` measured the print and
+Markdown payloads unchanged apart from these edition fields.
 
 ## CI evidence
 

@@ -10,13 +10,13 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 - Prepare toolkit `0.17.0` at hub release merge `8b94672` (tag `toolkit-v0.17.0` approved by the Owner), commit `8b946724ebf3b5631f9dfac1cb39bdae80d11e3f`, standard profile `1.1.0` and corrective edition `0.6.1` under `DEC-033` (Proposed). This version is prepared, not published; current state remains in `PROJECT_STATUS.md`.
 - Reading site: tables on phones keep words and headers whole, fit where they can, and keep the scroll fallback with an edge shadow and keyboard access. Every page gets a distinct description, Open Graph and Twitter metadata, the 1200 × 630 book card, Schema.org `Book`/`Chapter`/`WebPage`/`BreadcrumbList` JSON-LD and a sitemap `lastmod` from each source commit.
-- PDF, Word and Markdown content are unchanged; those payloads differ only by the edition version string. The unshipped `0.6.0` preparation is superseded by this corrective edition.
+- The PDF and Word editions add the `0.6.1` version strings and the new version-history row; the Markdown edition adds those and changes the `Commit` header to the build commit. No other content changes. `v0.6.0` is published; `0.6.1` is the next corrective edition.
 
 ## [0.6.0] - 2026-11-27
 
 ### Changed
 
-- Prepare toolkit `0.16.2` at hub release merge `25fb801` (tag `toolkit-v0.16.2` pending the Owner's approval), commit `25fb8010970f95e1d00afbff87f5657d1ce102ba`, standard profile `1.1.0` and edition `0.6.0` under `DEC-032` (Proposed). This version is prepared, not published; current state remains in `PROJECT_STATUS.md`.
+- Prepare toolkit `0.16.2` at hub release merge `25fb801` (tag `toolkit-v0.16.2`), commit `25fb8010970f95e1d00afbff87f5657d1ce102ba`, standard profile `1.1.0` and edition `0.6.0` under `DEC-032`. Published 2026-11-27 with seven assets, tag `v0.6.0` at `145f0cbf77955da89c45c9d1fd599453ae3203bb`; the hub catalog lists it. Current state remains in `PROJECT_STATUS.md`.
 - Every edition uses Inter for text and headings; the PDF body is 9.5 pt and the Word edition embeds Inter and JetBrains Mono. Source Sans 3 and Source Serif 4 are no longer used.
 - Figures print at 85% of their stated size and a figure that nearly fits the gap in front of it is scaled further, never below 75% of its natural size, in the PDF and Word editions (change `0081`). Callout boxes stay whole, and in Word no paragraph before a box or inside it keeps with next.
 - The reading site's navbar shows the repository's GitHub star count, read at build time by the release workflow; without a count the link is shown alone.
