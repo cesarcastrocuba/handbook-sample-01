@@ -60,7 +60,10 @@ from the 0.6.0 preparation, per the hub reviews of changes `0097` and `0099`.
 
 ## CI evidence
 
-TO FILL: code head and run after the PR is opened.
+Code head `42c0271bd3efdc39cd651ecbb7ffa5e509138ccf` passed the sample CI run
+`46365488300` (`Fast checks`, 1m48s); the pull-request run `46365517785` also passed. The commit
+that records this evidence is documentation only and changes no toolkit, workflow or manuscript
+file.
 
 ## Out of scope
 
