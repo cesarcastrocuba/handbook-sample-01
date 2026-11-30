@@ -37,7 +37,30 @@ unshipped 0.6.0 preparation; `v0.5.2` remains the latest published release.
 
 ## Checks
 
-TO FILL: fresh venv install, make check, make full, build evidence.
+A fresh venv at `/tmp/opencode/book-017-venv` installed `requirements.txt` from the committed pin and
+reported `handbook-toolkit 0.17.0`.
+
+| Command | Result |
+| --- | --- |
+| `make check` | 16 tests OK; repository check OK (106 links); `validate-book book.yaml` OK |
+| `make full` | 16 tests OK; descriptor, reading order, references and all eight chapters and three appendices OK |
+| `make build OUTPUT=/tmp/opencode/book-017-build` | seven-file set, version `0.6.1`; 18 HTML pages; PDF 62 A4 pages; DOCX 1,296,081 B |
+| `word_wrap_audit.py book.docx .../fonts/inter` | text width 470.6 pt; 2,457 words checked; **0 split words** |
+| sitemap | 18 `<url>` entries and 18 `<lastmod>` values (6 distinct source dates) |
+| index meta description | 86 characters, the catalog summary; Chapter 1 is 152 characters |
+
+The reading site carries the 0.17.0 metadata: `index.html` has `og:url` equal to the canonical
+`https://cesarcastrocuba.github.io/handbook-sample-01/`, `og:type=book`, the 1200 × 630 card and
+`Book`/`Person` JSON-LD; every page has a description and the sitemap has one `lastmod` per URL.
+No `publishing/metadata.yaml` SEO field was needed: the build derives the page descriptions, card,
+Open Graph/Twitter tags, JSON-LD and sitemap dates. No publication date is declared.
+
+PDF, Word and Markdown content are unchanged; the version string is the only intentional difference
+from the 0.6.0 preparation, per the hub reviews of changes `0097` and `0099`.
+
+## CI evidence
+
+TO FILL: code head and run after the PR is opened.
 
 ## Out of scope
 
