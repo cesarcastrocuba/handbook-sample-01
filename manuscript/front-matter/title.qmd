@@ -8,7 +8,7 @@ title: "Handbook Authoring and Publishing"
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.6.0 |
+| Version | 0.6.1 |
 | Approver and maintainer | Franz César Castro Cuba |
 | Scope | Introduction, Chapters 1–8, Appendices A–C and References |
 | Review cycle | At least annually and whenever the standard profile publishes a new major version |
@@ -26,6 +26,7 @@ title: "Handbook Authoring and Publishing"
 | 0.2.4 | November 2026 | Added gate checklist library to Appendix B, approval records to Appendix A templates, glossary definitions for release and verified artifact set, product-name clarification and Chapter 7 release-status wording fixes |
 | 0.2.5 | November 2026 | Built with toolkit 0.6.0; adds the Markdown edition (book.md) to the release |
 | 0.2.6 | November 2026 | Corrected the description of a release to seven files, including the Markdown edition |
+| 0.6.1 | November 2026 | Reading-site phone tables and search metadata (toolkit 0.17.0) |
 
 #### Maintenance and Contributions
 
