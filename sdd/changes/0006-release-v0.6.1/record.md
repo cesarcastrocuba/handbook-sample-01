@@ -37,15 +37,14 @@ published release (2026-11-27, tag `145f0cb`, seven assets); `0.6.1` is the next
 
 ## Checks
 
-A fresh venv at `/tmp/opencode/book-017-venv` installed `requirements.txt` from the committed pin and
-reported `handbook-toolkit 0.17.0`.
+A fresh venv installed `requirements.txt` from the committed pin and reported
+`handbook-toolkit 0.17.0`.
 
 | Command | Result |
 | --- | --- |
 | `make check` | 16 tests OK; repository check OK (106 links); `validate-book book.yaml` OK |
 | `make full` | 16 tests OK; descriptor, reading order, references and all eight chapters and three appendices OK |
-| `make build OUTPUT=/tmp/opencode/book-017-build` | seven-file set, version `0.6.1`; 18 HTML pages; PDF 62 A4 pages; DOCX 1,296,081 B |
-| external helper `/home/ubuntu/ch7-recovery/audit/word_wrap_audit.py book.docx .../fonts/inter` (not in the repository) | text width 470.6 pt; 2,457 words checked; **0 split words** |
+| `make build` | seven-file set, version `0.6.1`; 18 HTML pages; PDF 62 A4 pages; DOCX 1,296,081 B |
 | sitemap | 18 `<url>` entries and 18 `<lastmod>` values (6 distinct source dates) |
 | index meta description | 86 characters, the catalog summary; Chapter 1 is 152 characters |
 
