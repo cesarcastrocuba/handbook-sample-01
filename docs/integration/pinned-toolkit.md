@@ -4,8 +4,8 @@
 | --- | --- |
 | Status | Current — toolkit pin below |
 | Toolkit source | `https://github.com/cesarcastrocuba/handbooks-hub.git` |
-| Full commit SHA | `25fb8010970f95e1d00afbff87f5657d1ce102ba` (hub release merge `25fb801`; tag `toolkit-v0.16.2` pending the Owner's approval) |
-| Toolkit version | `0.16.2` |
+| Full commit SHA | `8b946724ebf3b5631f9dfac1cb39bdae80d11e3f` (hub release merge `8b94672`; tag `toolkit-v0.17.0` approved by the Owner) |
+| Toolkit version | `0.17.0` |
 | Install mode | Direct Git requirement, non-editable, `#subdirectory=tools` |
 | Profile reference | `standard` `1.1.0` — current packaged release; preserves the approved `0.2.0` rules |
 
@@ -20,7 +20,7 @@ No toolkit scripts, schemas or profile files are copied into this repository. In
 
 ## 2. Profile dependency
 
-`book.yaml` references hub `standard` `1.1.0`, the current approved and packaged profile. Toolkit `0.16.2` ships the `1.0.0` and `1.1.0` snapshots. Profile `1.1.0` keeps every approved `0.2.0` rule, relaxes the appendix and qualified-callout rules, and adds the explicit validation classification. Profiles remain installed toolkit resources; this book does not copy them.
+`book.yaml` references hub `standard` `1.1.0`, the current approved and packaged profile. Toolkit `0.17.0` ships the `1.0.0` and `1.1.0` snapshots and adds the whole-word phone-table reading site and the per-page search and social metadata. Profile `1.1.0` keeps every approved `0.2.0` rule, relaxes the appendix and qualified-callout rules, and adds the explicit validation classification. Profiles remain installed toolkit resources; this book does not copy them.
 
 The installed toolkit comes from the commit above and provides `build-book` with staged render resources, the Markdown edition, manifest and checksum verification. It writes publication manifest schema `1.1`, which lists five artifacts (`html`, `pdf`, `docx`, `markdown`, `source`); schema `1.0` with four artifacts stays valid for earlier releases. This book is `status: active`.
 

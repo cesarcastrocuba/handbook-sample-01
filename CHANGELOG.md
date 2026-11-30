@@ -4,6 +4,14 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-11-30
+
+### Changed
+
+- Prepare toolkit `0.17.0` at hub release merge `8b94672` (tag `toolkit-v0.17.0` approved by the Owner), commit `8b946724ebf3b5631f9dfac1cb39bdae80d11e3f`, standard profile `1.1.0` and corrective edition `0.6.1` under `DEC-033` (Proposed). This version is prepared, not published; current state remains in `PROJECT_STATUS.md`.
+- Reading site: tables on phones keep words and headers whole, fit where they can, and keep the scroll fallback with an edge shadow and keyboard access. Every page gets a distinct description, Open Graph and Twitter metadata, the 1200 × 630 book card, Schema.org `Book`/`Chapter`/`WebPage`/`BreadcrumbList` JSON-LD and a sitemap `lastmod` from each source commit.
+- PDF, Word and Markdown content are unchanged; those payloads differ only by the edition version string. The unshipped `0.6.0` preparation is superseded by this corrective edition.
+
 ## [0.6.0] - 2026-11-27
 
 ### Changed
