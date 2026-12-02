@@ -6,7 +6,7 @@
 | Scope | Platform phase 4; publication remains owner-gated |
 | Book config | [`publishing/_quarto.yml`](../../publishing/_quarto.yml) |
 | Release workflow | [`.github/workflows/release.yml`](../../.github/workflows/release.yml) |
-| Toolkit | `0.18.0`, pinned from public hub release merge `76e6cbd` (tag `toolkit-v0.18.0` approved by the Owner) at `76e6cbdefc73d6b521a79d79c3e5836f15bd3a86` |
+| Toolkit | `0.19.0`, pinned from public hub release merge `1b13cf3` (tag `toolkit-v0.19.0` approved by the Owner) at `1b13cf321a15efd18ae80182e4185727611d3b33` |
 | Profile | `standard` `1.1.0` |
 | Quarto | `1.11.9` |
 | Pandoc | `3.10` (bundled) |
@@ -41,10 +41,10 @@ No manifest, checksum, zip or packaging script is added to this repository.
 The toolkit is installed from `requirements.txt` as a non-editable package:
 
 ```text
-handbook-toolkit @ git+https://github.com/cesarcastrocuba/handbooks-hub.git@76e6cbdefc73d6b521a79d79c3e5836f15bd3a86#subdirectory=tools
+handbook-toolkit @ git+https://github.com/cesarcastrocuba/handbooks-hub.git@1b13cf321a15efd18ae80182e4185727611d3b33#subdirectory=tools
 ```
 
-`book.yaml` declares toolkit `0.18.0` and profile `standard` `1.1.0`. Toolkit `0.18.0` packages the `1.0.0` and `1.1.0` snapshots and includes the Markdown payload introduced in `0.6.0`, the qpdf PDF compaction introduced in `0.14.0`, the print figure and callout placement of `0.15.0`, the Inter typeface of `0.16.0`, the whole-word phone tables and per-page search metadata of `0.17.0`, the overflow-only table focus of `0.17.1`, and the reading-site theme switch, search palette, sidebar, phone bars, page transition and chapter headers of `0.18.0`; `1.1.0` preserves every approved `0.2.0` rule, relaxes the appendix and qualified-callout rules, and adds the validation classification. The toolkit resolves the packaged profile and stages its render resources: the table-layout filter, the task-checkbox filter and the callout Typst include. `publication.formats` still lists only `html`, `pdf` and `docx`: the Markdown edition is implicit, like the source bundle.
+`book.yaml` declares toolkit `0.19.0` and profile `standard` `1.1.0`. Toolkit `0.19.0` packages the `1.0.0` and `1.1.0` snapshots and includes the Markdown payload introduced in `0.6.0`, the qpdf PDF compaction introduced in `0.14.0`, the print figure and callout placement of `0.15.0`, the Inter typeface of `0.16.0`, the whole-word phone tables and per-page search metadata of `0.17.0`, the overflow-only table focus of `0.17.1`, and the reading-site theme switch, search palette, sidebar, phone bars, page transition and chapter headers of `0.18.0`, and the built phone bars and sidebar, one-column chapter header and shared-scale search palette of `0.19.0`; `1.1.0` preserves every approved `0.2.0` rule, relaxes the appendix and qualified-callout rules, and adds the validation classification. The toolkit resolves the packaged profile and stages its render resources: the table-layout filter, the task-checkbox filter and the callout Typst include. `publication.formats` still lists only `html`, `pdf` and `docx`: the Markdown edition is implicit, like the source bundle.
 
 Quarto supplies its bundled Pandoc and Typst. The repository validators do not require Quarto; only `build-book` does.
 

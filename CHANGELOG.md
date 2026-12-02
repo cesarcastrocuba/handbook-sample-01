@@ -4,6 +4,14 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ## [Unreleased]
 
+## [0.6.3] - 2026-12-02
+
+### Changed
+
+- Prepare toolkit `0.19.0` at hub release merge `1b13cf3` (tag `toolkit-v0.19.0` approved by the Owner), commit `1b13cf321a15efd18ae80182e4185727611d3b33`, standard profile `1.1.0` and edition `0.6.3` under `DEC-035`. This version is prepared, not published; current state remains in `PROJECT_STATUS.md`.
+- Reading site: the phone bars and the sidebar are written into the HTML at build time, so they show without JavaScript and stay in place during page-to-page transitions; each chapter and appendix opens with a one-column header and a card with its sections and summary; search results use body-sized titles and highlight whole words; the cover names the kind of build.
+- The PDF, Word and Markdown editions change only in the `0.6.3` version strings and the new version-history row (and the Markdown `Commit` header); no PDF or Word builder changed in toolkit `0.19.0`.
+
 ## [0.6.2] - 2026-12-02
 
 ### Changed
