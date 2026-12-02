@@ -1,4 +1,4 @@
 # Pinned shared toolkit. Direct VCS install from the public hub repository.
 # No parent checkout, no editable install, no copied toolkit code or schemas.
-# Full SHA is hub release merge 8b94672 (tag toolkit-v0.17.0 approved by the Owner), resolved to 40 characters.
-handbook-toolkit @ git+https://github.com/cesarcastrocuba/handbooks-hub.git@8b946724ebf3b5631f9dfac1cb39bdae80d11e3f#subdirectory=tools
+# Full SHA is hub release merge 76e6cbd (tag toolkit-v0.18.0 approved by the Owner), resolved to 40 characters.
+handbook-toolkit @ git+https://github.com/cesarcastrocuba/handbooks-hub.git@76e6cbdefc73d6b521a79d79c3e5836f15bd3a86#subdirectory=tools

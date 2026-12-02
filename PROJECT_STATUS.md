@@ -4,7 +4,7 @@ This file is the only source of current status. Decisions live in [`DECISIONS.md
 
 ## Phase
 
-Published and in maintenance. Gates 1, 2 and 3 are approved. `v0.6.0` is the latest published release: Introduction, Chapters 1–8, Appendices A–C and References. It was published on 2026-11-27 with seven assets, tag `v0.6.0` at `145f0cbf77955da89c45c9d1fd599453ae3203bb`, and the hub catalog lists it. Edition `0.6.1` is prepared for review, not published (`DEC-033`, Proposed).
+Published and in maintenance. Gates 1, 2 and 3 are approved. `v0.6.1` is the latest published release: Introduction, Chapters 1–8, Appendices A–C and References. It was published on 2026-11-30 by run `46411300862` from commit `3220ba5`, with seven assets, and the hub catalog lists it (hub PR 174). Edition `0.6.2` is prepared for review, not published (`DEC-034`).
 
 ## Gates
 
@@ -18,8 +18,9 @@ Gate state is machine-readable in [`docs/editorial/gates.json`](docs/editorial/g
 
 ## Current state
 
-- `0.6.1` is prepared, not published. It pins toolkit `0.17.0` at hub release merge `8b94672` (tag `toolkit-v0.17.0` approved by the Owner), commit `8b946724ebf3b5631f9dfac1cb39bdae80d11e3f`, and standard profile `1.1.0`; the reading site gains whole-word phone tables with the scroll fallback and per-page descriptions, Open Graph/Twitter metadata, a social card, JSON-LD and sitemap `lastmod`. The book-owned Document Control table shows `0.6.1` and a version-history row; publication metadata states `Prepared — not published`. The PDF and Word editions add the `0.6.1` version strings and the new history row; the Markdown edition adds those and changes the `Commit` header to the build commit. No other content changes. The edition needs the Owner's desktop Word check and tag approval (`DEC-033`, Proposed). No release workflow has been dispatched. `v0.6.0` remains the published edition.
-- `v0.6.0` is the latest published release. It pins toolkit `0.16.2` at hub release merge `25fb801` (tag `toolkit-v0.16.2`), commit `25fb8010970f95e1d00afbff87f5657d1ce102ba`, with profile `1.1.0`; the Inter edition adds the build-time star link, the 85% print figure scale, whole Word table words and the Document Control `Version` row. It was published on 2026-11-27 with seven assets, tag `v0.6.0` at `145f0cbf77955da89c45c9d1fd599453ae3203bb`; the hub catalog lists it (`DEC-032`, Approved).
+- `0.6.2` is prepared, not published. It pins toolkit `0.18.0` at hub release merge `76e6cbd` (tag `toolkit-v0.18.0` approved by the Owner), commit `76e6cbdefc73d6b521a79d79c3e5836f15bd3a86`, and standard profile `1.1.0`; the reading site gains the circular theme switch, the search palette (`Ctrl`/`Cmd`+`K` or `/`), the sidebar with the book's parts, read marks and progress kept in the reader's browser, the phone top and Back/Next bars, a content-only page transition and chapter headers. No PDF, Word or Markdown builder changed; the book-owned Document Control table shows `0.6.2` and a version-history row. The Owner chose this edition on 2026-12-02 (hub `HUB-DEC-051`); the tag needs the Owner's approval, and no desktop Word check is required. No release workflow has been dispatched. `v0.6.1` remains the published edition.
+- `v0.6.1` is the latest published release. It pins toolkit `0.17.0` at hub release merge `8b94672` (tag `toolkit-v0.17.0`), commit `8b946724ebf3b5631f9dfac1cb39bdae80d11e3f`, and standard profile `1.1.0`; the reading site gains whole-word phone tables with the scroll fallback and per-page descriptions, Open Graph/Twitter metadata, a social card, JSON-LD and sitemap `lastmod`. The book-owned Document Control table shows `0.6.1` and a version-history row; publication metadata states `Prepared — not published`. The PDF and Word editions add the `0.6.1` version strings and the new history row; the Markdown edition adds those and changes the `Commit` header to the build commit. No other content changes. It was published on 2026-11-30 by run `46411300862` from `3220ba5` with seven assets; the hub catalog lists it (`DEC-033`, Approved).
+- `v0.6.0` remains published as the previous edition. It pins toolkit `0.16.2` at hub release merge `25fb801` (tag `toolkit-v0.16.2`), commit `25fb8010970f95e1d00afbff87f5657d1ce102ba`, with profile `1.1.0`; the Inter edition adds the build-time star link, the 85% print figure scale, whole Word table words and the Document Control `Version` row. It was published on 2026-11-27 with seven assets, tag `v0.6.0` at `145f0cbf77955da89c45c9d1fd599453ae3203bb`; the hub catalog lists it (`DEC-032`, Approved).
 - `v0.5.2` remains published as the previous edition. It pins toolkit `0.11.0` at `d4bef53af4c70f86fecdb13d1924c79353dde32f`, with uniform surface table rows and cream rules in every edition, no page transition, compact reading-site scale and rounder controls. The release checked the deployed site's assets. No manuscript content change (`DEC-031`). The Owner inspected the CI-built `book.docx` in desktop Word and approved the tag on 2026-11-15.
 
 - `v0.5.1` remains published as the previous edition. It upgrades to toolkit `0.10.3`: in desktop Word, Contents, the List of Tables and the List of Figures open with their entries and page numbers and can be updated with F9, and captioned tables show alternate-row banding; `v0.4.2` and `v0.5.0` showed those indexes empty until the reader pressed F9. The reading site serves its stylesheets and fonts from a path that current Pages actions publish. No manuscript content change (`DEC-030`).
@@ -32,18 +33,18 @@ Gate state is machine-readable in [`docs/editorial/gates.json`](docs/editorial/g
 - `v0.2.1` is superseded. Its release page and assets were deleted on 2026-11-09 and its tag stays, under hub decision `HUB-DEC-023`.
 - Earlier editions `v0.1.0` to `v0.2.0` had their release pages and assets withdrawn; their tags stay (`DEC-016`).
 - Reading site: <https://cesarcastrocuba.github.io/handbook-sample-01/>. The hub catalog is updated to a new release through a separate hub pull request.
-- Toolkit `0.17.0` pinned at hub release merge `8b94672` (tag `toolkit-v0.17.0` approved by the Owner), commit `8b946724ebf3b5631f9dfac1cb39bdae80d11e3f`, with profile `1.1.0`, Quarto `1.11.9`, qpdf 11 or later and Inter in the PDF and Word editions.
+- Toolkit `0.18.0` pinned at hub release merge `76e6cbd` (tag `toolkit-v0.18.0` approved by the Owner), commit `76e6cbdefc73d6b521a79d79c3e5836f15bd3a86`, with profile `1.1.0`, Quarto `1.11.9`, qpdf 11 or later and Inter in the PDF and Word editions.
 - `make full` passes for the descriptor, reading order, references and all chapters and appendices.
 - `main` is protected: changes arrive through a pull request with passing CI (`DEC-015`), and a branch must be up to date with `main` before merge (hub `HUB-DEC-026`).
 
 ## Open
 
-- Owner desktop Word acceptance of the CI-built `0.6.1` DOCX is pending before tagging; `DEC-033` is Proposed.
+- The Owner's approval of the tag `v0.6.2` is pending (`DEC-034`); no desktop Word check is required (hub `HUB-DEC-051`).
 - The six-file description is corrected and published in `v0.2.6`; the unified design is published in `v0.2.7`; the independent review is recorded in [`docs/editorial/reviews/v0.2.6-reviews.md`](docs/editorial/reviews/v0.2.6-reviews.md). The independent content review of the `v0.2.0` front-matter and appendix changes and the visual review of the published `v0.2.2` PDF are recorded in [`docs/editorial/reviews/v0.2.4-reviews.md`](docs/editorial/reviews/v0.2.4-reviews.md).
 
 ## Next step
 
-Complete independent review and CI, then obtain the Owner’s desktop Word acceptance of the CI-built `0.6.1` `book.docx` before tagging. The release workflow has not been dispatched.
+Complete independent review and CI, then obtain the Owner's approval of the tag `v0.6.2`. The release workflow has not been dispatched.
 
 ## Verification
 

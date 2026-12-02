@@ -4,13 +4,21 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ## [Unreleased]
 
+## [0.6.2] - 2026-12-02
+
+### Changed
+
+- Prepare toolkit `0.18.0` at hub release merge `76e6cbd` (tag `toolkit-v0.18.0` approved by the Owner), commit `76e6cbdefc73d6b521a79d79c3e5836f15bd3a86`, standard profile `1.1.0` and edition `0.6.2` under `DEC-034`. This version is prepared, not published; current state remains in `PROJECT_STATUS.md`.
+- Reading site: the theme switch reveals the new theme in a circle from the toggle; search opens as a palette (`Ctrl`/`Cmd`+`K` or `/`) with grouped, highlighted results; the sidebar shows the book's parts with counts, chapter numbers, the current page, read marks and a progress line kept in the reader's browser; on phones a slim top bar and a fixed Back/Next bar stay in reach; only the text area fades and slides between pages; every chapter and appendix opens with a header showing its position, reading time, sections and a section track.
+- The PDF, Word and Markdown editions change only in the `0.6.2` version strings and the new version-history row (and the Markdown `Commit` header); no print or Markdown builder changed in toolkit `0.18.0`.
+
 ## [0.6.1] - 2026-11-30
 
 ### Changed
 
-- Prepare toolkit `0.17.0` at hub release merge `8b94672` (tag `toolkit-v0.17.0` approved by the Owner), commit `8b946724ebf3b5631f9dfac1cb39bdae80d11e3f`, standard profile `1.1.0` and corrective edition `0.6.1` under `DEC-033` (Proposed). This version is prepared, not published; current state remains in `PROJECT_STATUS.md`.
+- Prepare toolkit `0.17.0` at hub release merge `8b94672` (tag `toolkit-v0.17.0` approved by the Owner), commit `8b946724ebf3b5631f9dfac1cb39bdae80d11e3f`, standard profile `1.1.0` and corrective edition `0.6.1` under `DEC-033`. Published 2026-11-30 by run `46411300862` from `3220ba5` with seven assets; the hub catalog lists it. Current state remains in `PROJECT_STATUS.md`.
 - Reading site: tables on phones keep words and headers whole, fit where they can, and keep the scroll fallback with an edge shadow and keyboard access. Every page gets a distinct description, Open Graph and Twitter metadata, the 1200 × 630 book card, Schema.org `Book`/`Chapter`/`WebPage`/`BreadcrumbList` JSON-LD and a sitemap `lastmod` from each source commit.
-- The PDF and Word editions add the `0.6.1` version strings and the new version-history row; the Markdown edition adds those and changes the `Commit` header to the build commit. No other content changes. `v0.6.0` is published; `0.6.1` is the next corrective edition.
+- The PDF and Word editions add the `0.6.1` version strings and the new version-history row; the Markdown edition adds those and changes the `Commit` header to the build commit. No other content changes.
 
 ## [0.6.0] - 2026-11-27
 
