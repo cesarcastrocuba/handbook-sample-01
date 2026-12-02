@@ -8,7 +8,7 @@ title: "Handbook Authoring and Publishing"
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.6.1 |
+| Version | 0.6.2 |
 | Approver and maintainer | Franz César Castro Cuba |
 | Scope | Introduction, Chapters 1–8, Appendices A–C and References |
 | Review cycle | At least annually and whenever the standard profile publishes a new major version |
@@ -27,6 +27,7 @@ title: "Handbook Authoring and Publishing"
 | 0.2.5 | November 2026 | Built with toolkit 0.6.0; adds the Markdown edition (book.md) to the release |
 | 0.2.6 | November 2026 | Corrected the description of a release to seven files, including the Markdown edition |
 | 0.6.1 | November 2026 | Reading-site phone tables and search metadata (toolkit 0.17.0) |
+| 0.6.2 | December 2026 | Reading-site theme switch, search palette, sidebar with reading progress, phone navigation bars, page transitions and chapter headers (toolkit 0.18.0) |
 
 #### Maintenance and Contributions
 
