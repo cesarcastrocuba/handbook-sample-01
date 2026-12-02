@@ -18,7 +18,7 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 - Prepare toolkit `0.17.0` at hub release merge `8b94672` (tag `toolkit-v0.17.0` approved by the Owner), commit `8b946724ebf3b5631f9dfac1cb39bdae80d11e3f`, standard profile `1.1.0` and corrective edition `0.6.1` under `DEC-033`. Published 2026-11-30 by run `46411300862` from `3220ba5` with seven assets; the hub catalog lists it. Current state remains in `PROJECT_STATUS.md`.
 - Reading site: tables on phones keep words and headers whole, fit where they can, and keep the scroll fallback with an edge shadow and keyboard access. Every page gets a distinct description, Open Graph and Twitter metadata, the 1200 × 630 book card, Schema.org `Book`/`Chapter`/`WebPage`/`BreadcrumbList` JSON-LD and a sitemap `lastmod` from each source commit.
-- The PDF and Word editions add the `0.6.1` version strings and the new version-history row; the Markdown edition adds those and changes the `Commit` header to the build commit. No other content changes. `v0.6.0` is published; `0.6.1` is the next corrective edition.
+- The PDF and Word editions add the `0.6.1` version strings and the new version-history row; the Markdown edition adds those and changes the `Commit` header to the build commit. No other content changes.
 
 ## [0.6.0] - 2026-11-27
 

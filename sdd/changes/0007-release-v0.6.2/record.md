@@ -22,4 +22,10 @@ because no print or Markdown builder changed (hub change `0124`).
 
 ## Evidence
 
-Recorded in the pull request.
+| Command | Result |
+| --- | --- |
+| `pip install -r requirements.txt` in a fresh venv | `handbook-toolkit 0.18.0` |
+| `make full` | exit 0 |
+| Pull request CI | green on the pull request head |
+
+The upgrade from `0.17.0` also brings the `0.17.1` overflow-only table focus (hub change `0104`).
