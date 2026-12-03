@@ -4,6 +4,14 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ## [Unreleased]
 
+## [0.6.4] - 2026-12-03
+
+### Changed
+
+- Prepare toolkit `0.20.0` at hub release merge `3c2c872` (tag `toolkit-v0.20.0` approved by the Owner), commit `3c2c87287e5f689f82c27c51f4594712e04e114a`, standard profile `1.1.0` and edition `0.6.4` under `DEC-036`. This version is prepared, not published; current state remains in `PROJECT_STATUS.md`.
+- Reading site: the accessibility floor from the hub audit (contrast, 12 px text, 24 px targets, Escape and focus in the phone menu, anchors below the phone bar, long URLs that wrap); an HTML edition that works from disk, with search; one "Source" link to the repository with the GitHub icon and the star count, instead of a separate star link; icons on the desktop navbar links; read checks in the sidebar.
+- The PDF, Word and Markdown editions change only in the `0.6.4` version strings and the new version-history row (and the Markdown `Commit` header); no PDF or Word builder changed in toolkit `0.20.0`.
+
 ## [0.6.3] - 2026-12-02
 
 ### Changed
