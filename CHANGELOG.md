@@ -4,6 +4,14 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ## [Unreleased]
 
+## [0.6.5] - 2026-12-03
+
+### Changed
+
+- Prepare toolkit `0.21.0` at hub release merge `745a099` (tag `toolkit-v0.21.0` approved by the Owner), commit `745a09992be9c187b6b6a5e5e26c0b097a1d395e`, standard profile `1.1.0` and edition `0.6.5` under `DEC-037`. This version is prepared, not published; current state remains in `PROJECT_STATUS.md`.
+- Reading site: a search highlight no longer splits the word it marks, and search excerpts start and end on whole words; phone tables keep their rounded edge without a band under the last row; pages end with less empty space before the footer; the cover opens the first sidebar section (front matter).
+- The PDF, Word and Markdown editions change only in the `0.6.5` version strings and the new version-history row (and the Markdown `Commit` header); no PDF or Word builder changed in toolkit `0.21.0`.
+
 ## [0.6.4] - 2026-12-03
 
 ### Changed
