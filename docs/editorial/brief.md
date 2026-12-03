@@ -131,8 +131,8 @@ Gate 3 is an approval of written work, not a precondition for writing it. Gates 
 
 **Assumptions**
 
-- The pinned `handbook-toolkit` `0.21.0` is installed from the public hub release merge `745a099` (tag `toolkit-v0.21.0` approved by the Owner) recorded in `requirements.txt`; manuscript, reference and artifact validation are available.
-- The content profile is aligned with hub `standard` `1.1.0`, which preserves the approved `0.2.0` rules and is packaged on hub `main` at `745a099`.
+- The pinned `handbook-toolkit` `0.22.0` is installed from the public hub release merge `15146e1` (tag `toolkit-v0.22.0` approved by the Owner) recorded in `requirements.txt`; manuscript, reference and artifact validation are available.
+- The content profile is aligned with hub `standard` `1.1.0`, which preserves the approved `0.2.0` rules and is packaged on hub `main` at `15146e1`.
 - The sample book is a demonstration, not a replacement for the existing handbook.
 - English is the publication language.
 - The owner confirmed the public attribution on 2026-11-09 (`DEC-017`).

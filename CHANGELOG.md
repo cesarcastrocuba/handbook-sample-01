@@ -4,6 +4,14 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ## [Unreleased]
 
+## [0.6.6] - 2026-12-03
+
+### Changed
+
+- Prepare toolkit `0.22.0` at hub release merge `15146e1` (tag `toolkit-v0.22.0` approved by the Owner), commit `15146e18a77bb97f4b2927de0c8cc356c35bb617`, standard profile `1.1.0` and edition `0.6.6` under `DEC-038`. This version is prepared, not published; current state remains in `PROJECT_STATUS.md`.
+- Reading site: the cover's Start reading opens the Introduction; on a phone, the chapter sections stay reachable as numbered dots under the top bar; a section link never leaves the section invisible.
+- The PDF, Word and Markdown editions change only in the `0.6.6` version strings and the new version-history row (and the Markdown `Commit` header); no PDF or Word builder changed in toolkit `0.22.0`.
+
 ## [0.6.5] - 2026-12-03
 
 ### Changed
