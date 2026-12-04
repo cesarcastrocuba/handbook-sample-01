@@ -4,6 +4,13 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ## [Unreleased]
 
+## [0.6.7] - 2026-12-04
+
+### Changed
+
+- Prepare toolkit `0.22.1` at hub release merge `e6b83b6` (tag `toolkit-v0.22.1` approved by the Owner), commit `e6b83b6322ad88dfcc1a643716eca992d68c9524`, standard profile `1.1.0` and edition `0.6.7` under `DEC-039`. This version is prepared, not published; current state remains in `PROJECT_STATUS.md`.
+- Reading site: a search result that marks a word in a chapter's "Use this chapter when" list keeps the list on its lines instead of collapsing it into overlapping words.
+
 ## [0.6.6] - 2026-12-03
 
 ### Changed
