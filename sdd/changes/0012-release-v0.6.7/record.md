@@ -27,3 +27,12 @@ portal in one pass on 2026-12-04 (hub `HUB-DEC-060`, "Dale caña"). That approva
 
 CI runs `make full` and the artifact build on this branch; the results are reported with the pull
 request. The release workflow runs after the merge.
+
+## Publication
+
+- Tag `v0.6.7` at `f6a5f84` (PR 41). Release run `47415807348` succeeded on 2026-12-04 with seven
+  assets; the release is marked latest.
+- Hub catalog PR 227 (merge `4be6a40`) lists it; hub portal run 47440071396 passed build, deploy and
+  verify, and the live portal shows `v0.6.7`.
+- The known gap is closed: a live audit of every reading-site page at 390 and 1280 px with the
+  searches `archi` and `use` found no highlight that breaks the "Use this chapter when" list.
