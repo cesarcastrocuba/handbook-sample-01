@@ -4,6 +4,12 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ## [Unreleased]
 
+## [0.6.8] - 2026-12-05
+
+### Changed
+
+- Accessibility: the Document Control subsections (Ownership and Review, Version History, Maintenance and Contributions, License and Usage Notice) are unnumbered, unlisted level-2 headings instead of level 4, so the heading outline skips no level. Toolkit `0.22.1` and standard profile `1.1.0` are unchanged.
+
 ## [0.6.7] - 2026-12-04
 
 ### Changed

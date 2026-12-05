@@ -4,16 +4,16 @@ title: "Handbook Authoring and Publishing"
 
 # Document Control {.unnumbered}
 
-#### Ownership and Review
+## Ownership and Review {.unnumbered .unlisted}
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.6.7 |
+| Version | 0.6.8 |
 | Approver and maintainer | Franz César Castro Cuba |
 | Scope | Introduction, Chapters 1–8, Appendices A–C and References |
 | Review cycle | At least annually and whenever the standard profile publishes a new major version |
 
-#### Version History
+## Version History {.unnumbered .unlisted}
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
@@ -33,11 +33,12 @@ title: "Handbook Authoring and Publishing"
 | 0.6.5 | December 2026 | Reading-site search highlights in whole words, phone tables and less empty space at page ends (toolkit 0.21.0) |
 | 0.6.6 | December 2026 | Reading-site Start reading at the Introduction, phone section dots and sections that stay visible after a jump (toolkit 0.22.0) |
 | 0.6.7 | December 2026 | Reading-site search results keep the "Use this chapter when" list on its lines (toolkit 0.22.1) |
+| 0.6.8 | December 2026 | Accessibility: the Document Control subsections are level-2 headings, so the heading outline skips no level |
 
-#### Maintenance and Contributions
+## Maintenance and Contributions {.unnumbered .unlisted}
 
 This handbook follows the contribution and review process in `CONTRIBUTING.md` in the repository. Substantive changes require an independent review record before approval; the reviewer must not be the author. Chapter 8 describes how contributions, errata, new editions and retirement are handled.
 
-#### License and Usage Notice
+## License and Usage Notice {.unnumbered .unlisted}
 
 Content is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0); scripts and build configuration are licensed under MIT. Examples are illustrative, and product names appear only as labelled examples.
