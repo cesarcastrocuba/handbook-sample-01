@@ -4,7 +4,7 @@ This file is the only source of current status. Decisions live in [`DECISIONS.md
 
 ## Phase
 
-Published and in maintenance. Gates 1, 2 and 3 are approved. `v0.6.7` is the latest published release: Introduction, Chapters 1–8, Appendices A–C and References. It was published on 2026-12-04 by run `47415807348` from commit `f6a5f84` (PR 41), with seven assets, and the hub catalog lists it (hub PR 227, `DEC-039`). Edition `0.6.8` is prepared, not published (`DEC-040`).
+Published and in maintenance. Gates 1, 2 and 3 are approved. `v0.6.8` is the latest published release: Introduction, Chapters 1–8, Appendices A–C and References. It was published on 2026-12-05 by run `47579418490` from commit `7491325` (PR 43), with seven assets, and the hub catalog lists it (hub PR 229, `DEC-040`).
 
 ## Gates
 
@@ -18,8 +18,8 @@ Gate state is machine-readable in [`docs/editorial/gates.json`](docs/editorial/g
 
 ## Current state
 
-- `0.6.8` is prepared, not published. It keeps toolkit `0.22.1` and makes the Document Control subsections level-2 headings, so the heading outline skips no level (`DEC-040`).
-- `v0.6.7` is published as the current edition (run `47415807348` from `f6a5f84`, hub catalog PR 227). It pins toolkit `0.22.1` at hub release merge `e6b83b6` (tag `toolkit-v0.22.1` approved by the Owner), commit `e6b83b6322ad88dfcc1a643716eca992d68c9524`, and standard profile `1.1.0`; a search result that marks a word in a chapter's "Use this chapter when" list keeps the list on its lines.
+- `v0.6.8` is published as the current edition (run `47579418490` from `7491325`, hub catalog PR 229), after the Owner's desktop Word check and tag approval on 2026-12-05. It keeps toolkit `0.22.1` and makes the Document Control subsections level-2 headings, so the heading outline skips no level (`DEC-040`).
+- `v0.6.7` was published by run `47415807348` from `f6a5f84` and listed by hub catalog PR 227. It pins toolkit `0.22.1` at hub release merge `e6b83b6` (tag `toolkit-v0.22.1` approved by the Owner), commit `e6b83b6322ad88dfcc1a643716eca992d68c9524`, and standard profile `1.1.0`; a search result that marks a word in a chapter's "Use this chapter when" list keeps the list on its lines.
 - `v0.6.6` remains published as the previous edition (run `47233607936`, hub catalog PR 223). It pins toolkit 0.22.0 at hub release merge `15146e1` (tag `toolkit-v0.22.0` approved by the Owner), commit `15146e18a77bb97f4b2927de0c8cc356c35bb617`, and standard profile `1.1.0`; the reading site opens Start reading at the Introduction, shows the chapter sections as numbered dots under the phone top bar, and keeps every section visible after a section link. No PDF or Word builder changed; the book-owned Document Control table shows `0.6.6` and a version-history row. The Owner approved this edition on 2026-12-03 (hub `HUB-DEC-059`, `DEC-038`).
 - `v0.6.5` was published before it. It pins toolkit 0.21.0 at hub release merge `745a099` (tag `toolkit-v0.21.0` approved by the Owner), commit `745a09992be9c187b6b6a5e5e26c0b097a1d395e`, and standard profile `1.1.0`; the reading site keeps search highlights and excerpts in whole words, rounds phone tables without a band under the last row, ends each page with less empty space and opens the first sidebar section on the cover. No PDF or Word builder changed; the book-owned Document Control table shows `0.6.5` and a version-history row. The Owner approved this edition on 2026-12-03 (hub `HUB-DEC-057`, `DEC-037`). It was published on 2026-12-03 by run `47199770748` from `bc0c529` (sample PR 39) with seven assets; the hub catalog lists it (hub PR 219).
 - `v0.6.4` remains published as a previous edition. It pins toolkit 0.20.0 at hub release merge `3c2c872` (tag `toolkit-v0.20.0` approved by the Owner), commit `3c2c87287e5f689f82c27c51f4594712e04e114a`, and standard profile `1.1.0`; the reading site gains the accessibility floor from the hub audit (contrast, 12 px text, 24 px targets, Escape and focus in the phone menu, anchors below the phone bar), an HTML edition that works from disk with search, one "Source" link to the repository with the star count, navbar icons, and read checks in the sidebar. No PDF or Word builder changed; the book-owned Document Control table shows `0.6.4` and a version-history row. The Owner approved this edition on 2026-12-03 (hub `HUB-DEC-055`, `DEC-036`). It was published on 2026-12-03 by run `47139906578` from `6ba45ee` (sample PR 38) with seven assets; the hub catalog lists it (hub PR 215).
@@ -49,7 +49,7 @@ Gate state is machine-readable in [`docs/editorial/gates.json`](docs/editorial/g
 
 ## Next step
 
-The Owner checks the `0.6.8` DOCX in desktop Word; after the Owner's approval, merge and tag `v0.6.8` (`DEC-040`). The release workflow has not been dispatched.
+None open. `v0.6.8` is published, listed by hub catalog PR 229 and served by the reading site.
 
 ## Verification
 
