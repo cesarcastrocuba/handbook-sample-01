@@ -4,6 +4,12 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ## [Unreleased]
 
+## [0.6.10] - 2026-12-09
+
+### Changed
+
+- Prepare toolkit `0.23.1` at hub release merge `e2c99eb` (hub `HUB-DEC-065`) and edition `0.6.10` under `DEC-042`: the GitHub edition lists its contents as bullets, and the lifecycle figure has a white background like the other figures.
+
 ## [0.6.9] - 2026-12-09
 
 ### Changed

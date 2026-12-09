@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 430" role="img" aria-labelledby="title desc">
   <title id="title">The handbook lifecycle</title>
   <desc id="desc">Seven boxes connected by arrows: brief, outline, pilot, expansion, release, maintenance and retirement.</desc>
-  <rect width="1260" height="430" fill="#F6F1E7"/>
+  <rect width="1260" height="430" fill="#FFFFFF"/>
   <g fill="none" stroke="#1D2A2C" stroke-width="2">
     <rect x="30" y="55" width="280" height="115" rx="8"/>
     <rect x="335" y="55" width="280" height="115" rx="8"/>

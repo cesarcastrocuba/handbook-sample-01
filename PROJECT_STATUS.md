@@ -18,7 +18,8 @@ Gate state is machine-readable in [`docs/editorial/gates.json`](docs/editorial/g
 
 ## Current state
 
-- `v0.6.9` is prepared (`DEC-041`): toolkit `0.23.0`, whose release workflow also publishes the GitHub edition on the `read` branch. The Owner approved its tag on 2026-12-09 (hub `HUB-DEC-063`).
+- `v0.6.10` is prepared (`DEC-042`): toolkit `0.23.1` (GitHub edition contents as bullets) and the lifecycle figure on a white background. The Owner approved its release on 2026-12-09 (hub `HUB-DEC-065`).
+- `v0.6.9` was prepared (`DEC-041`): toolkit `0.23.0`, whose release workflow also publishes the GitHub edition on the `read` branch. The Owner approved its tag on 2026-12-09 (hub `HUB-DEC-063`).
 - `v0.6.8` is published as the current edition (run `47579418490` from `7491325`, hub catalog PR 229), after the Owner's desktop Word check and tag approval on 2026-12-05. It keeps toolkit `0.22.1` and makes the Document Control subsections level-2 headings, so the heading outline skips no level (`DEC-040`).
 - `v0.6.7` was published by run `47415807348` from `f6a5f84` and listed by hub catalog PR 227. It pins toolkit `0.22.1` at hub release merge `e6b83b6` (tag `toolkit-v0.22.1` approved by the Owner), commit `e6b83b6322ad88dfcc1a643716eca992d68c9524`, and standard profile `1.1.0`; a search result that marks a word in a chapter's "Use this chapter when" list keeps the list on its lines.
 - `v0.6.6` remains published as the previous edition (run `47233607936`, hub catalog PR 223). It pins toolkit 0.22.0 at hub release merge `15146e1` (tag `toolkit-v0.22.0` approved by the Owner), commit `15146e18a77bb97f4b2927de0c8cc356c35bb617`, and standard profile `1.1.0`; the reading site opens Start reading at the Introduction, shows the chapter sections as numbered dots under the phone top bar, and keeps every section visible after a section link. No PDF or Word builder changed; the book-owned Document Control table shows `0.6.6` and a version-history row. The Owner approved this edition on 2026-12-03 (hub `HUB-DEC-059`, `DEC-038`).
@@ -40,7 +41,7 @@ Gate state is machine-readable in [`docs/editorial/gates.json`](docs/editorial/g
 - `v0.2.1` is superseded. Its release page and assets were deleted on 2026-11-09 and its tag stays, under hub decision `HUB-DEC-023`.
 - Earlier editions `v0.1.0` to `v0.2.0` had their release pages and assets withdrawn; their tags stay (`DEC-016`).
 - Reading site: <https://cesarcastrocuba.github.io/handbook-sample-01/>. The hub catalog is updated to a new release through a separate hub pull request.
-- Toolkit `0.23.0` pinned at hub release merge `7bbb285` (`HUB-DEC-063`), commit `7bbb285c507274f32ec2dbfaca16f191687f571e`, with profile `1.1.0`, Quarto `1.11.9`, qpdf 11 or later and Inter in the PDF and Word editions.
+- Toolkit `0.23.1` pinned at hub release merge `e2c99eb` (`HUB-DEC-065`), commit `e2c99eb8d891a8e533c3c5cd3484c66f3777b378`, with profile `1.1.0`, Quarto `1.11.9`, qpdf 11 or later and Inter in the PDF and Word editions.
 - `make full` passes for the descriptor, reading order, references and all chapters and appendices.
 - `main` is protected: changes arrive through a pull request with passing CI (`DEC-015`), and a branch must be up to date with `main` before merge (hub `HUB-DEC-026`).
 

@@ -8,7 +8,7 @@ title: "Handbook Authoring and Publishing"
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.6.9 |
+| Version | 0.6.10 |
 | Approver and maintainer | Franz César Castro Cuba |
 | Scope | Introduction, Chapters 1–8, Appendices A–C and References |
 | Review cycle | At least annually and whenever the standard profile publishes a new major version |
@@ -35,6 +35,7 @@ title: "Handbook Authoring and Publishing"
 | 0.6.7 | December 2026 | Reading-site search results keep the "Use this chapter when" list on its lines (toolkit 0.22.1) |
 | 0.6.8 | December 2026 | Accessibility: the Document Control subsections are level-2 headings, so the heading outline skips no level |
 | 0.6.9 | December 2026 | GitHub edition: each final release also publishes the book on the repository's `read` branch, one Markdown file per chapter with its figures, readable on github.com (toolkit 0.23.0) |
+| 0.6.10 | December 2026 | Contents of the GitHub edition as a bulleted list, since chapter titles carry their own numbers (toolkit 0.23.1) |
 
 ## Maintenance and Contributions {.unnumbered .unlisted}
 
