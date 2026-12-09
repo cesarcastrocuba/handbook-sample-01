@@ -2,7 +2,7 @@
 
 A sample handbook that demonstrates how to plan, write, review and publish a maintainable technical handbook. It is the reference book for the handbook platform and is written in public so the workflow itself can be inspected.
 
-**Published handbook.** Read it at <https://cesarcastrocuba.github.io/handbook-sample-01/> or download it from [Releases](https://github.com/cesarcastrocuba/handbook-sample-01/releases). Current release state is in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
+**Published handbook.** Read it at <https://cesarcastrocuba.github.io/handbook-sample-01/> read it on GitHub as Markdown with its figures on the [`read` branch](https://github.com/cesarcastrocuba/handbook-sample-01/tree/read) (from edition 0.6.9), or download it from [Releases](https://github.com/cesarcastrocuba/handbook-sample-01/releases). Current release state is in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
 ## Current gate
 
@@ -69,7 +69,7 @@ handbook-toolkit validate-book book.yaml
 
 `make full` runs the fast checks, full descriptor/reading-order validation, cross-reference validation and chapter-profile validation for all eight chapters and the three appendices. It does not build artifacts.
 
-Artifact builds use the pinned `handbook-toolkit` `0.22.1`, standard profile `1.1.0`, Quarto `1.11.9` and qpdf 11 or later. A build writes the seven-file release directory outside the repository (HTML ZIP, Markdown edition, PDF, DOCX, source ZIP, manifest and checksums); artifacts are never committed. The command, release workflow, verification steps and known renderer limits are in [`docs/build/pipeline-spec.md`](docs/build/pipeline-spec.md). Full prerequisites and troubleshooting are in [`docs/setup.md`](docs/setup.md).
+Artifact builds use the pinned `handbook-toolkit` `0.23.0`, standard profile `1.1.0`, Quarto `1.11.9` and qpdf 11 or later. A build writes the seven-file release directory outside the repository (HTML ZIP, Markdown edition, PDF, DOCX, source ZIP, manifest and checksums); artifacts are never committed. The command, release workflow, verification steps and known renderer limits are in [`docs/build/pipeline-spec.md`](docs/build/pipeline-spec.md). Full prerequisites and troubleshooting are in [`docs/setup.md`](docs/setup.md).
 
 ## Workflow
 

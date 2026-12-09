@@ -4,6 +4,12 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ## [Unreleased]
 
+## [0.6.9] - 2026-12-09
+
+### Changed
+
+- Prepare toolkit `0.23.0` at hub release merge `7bbb285` (hub `HUB-DEC-063`), standard profile `1.1.0` and edition `0.6.9` under `DEC-041`. The release workflow also publishes the GitHub edition on the `read` branch: one Markdown file per manuscript file with its figures. The PDF, Word, HTML and Markdown editions are unchanged apart from the version strings.
+
 ## [0.6.8] - 2026-12-05
 
 ### Changed

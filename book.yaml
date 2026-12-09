@@ -1,7 +1,7 @@
 # Book descriptor. This file does not approve a gate or a profile.
 #
-# Toolkit source: public hub release merge e6b83b6 (tag toolkit-v0.22.1 approved by the Owner), full SHA
-# e6b83b6322ad88dfcc1a643716eca992d68c9524, installed from requirements.txt.
+# Toolkit source: public hub release merge 7bbb285 (toolkit 0.23.0, HUB-DEC-063), full SHA
+# 7bbb285c507274f32ec2dbfaca16f191687f571e, installed from requirements.txt.
 #
 # Profile source: standard 1.1.0 is approved and packaged on hub main at the
 # same commit. It preserves the approved 0.2.0 rules, relaxes the appendix and
@@ -16,7 +16,7 @@ profile:
   id: standard
   version: "1.1.0"
 
-toolkit: "0.22.1"
+toolkit: "0.23.0"
 
 license:
   content: CC-BY-SA-4.0
