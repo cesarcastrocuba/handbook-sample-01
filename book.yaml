@@ -1,9 +1,9 @@
 # Book descriptor. This file does not approve a gate or a profile.
 #
-# Toolkit source: public hub release merge e2c99eb (toolkit 0.23.1, HUB-DEC-065), full SHA
-# e2c99eb8d891a8e533c3c5cd3484c66f3777b378, installed from requirements.txt.
+# Toolkit source: HandbookForge v0.25.0 (hub HUB-DEC-066), full SHA
+# 16bac1c543f9f63ab7df528536e036298007f216, installed from requirements.txt.
 #
-# Profile source: standard 1.1.0 is approved and packaged on hub main at the
+# Profile source: standard 1.1.0 is approved and packaged in HandbookForge at the
 # same commit. It preserves the approved 0.2.0 rules, relaxes the appendix and
 # qualified-callout rules, and adds the enforcement classification. Profiles
 # ship as installed toolkit resources; this descriptor does not copy them.
@@ -16,7 +16,7 @@ profile:
   id: standard
   version: "1.1.0"
 
-toolkit: "0.23.1"
+toolkit: "0.25.0"
 
 license:
   content: CC-BY-SA-4.0

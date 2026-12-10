@@ -28,7 +28,7 @@ Define a term where it first matters, then keep the glossary consistent with the
 
 - **Brief.** The approved record of the reader, promise, scope, non-goals, evidence, owner and change rule.
 - **Build once.** Producing the release artifacts one time from an approved commit and publishing those exact bytes.
-- **Catalog.** The hub index of approved releases; it links to immutable assets and does not mirror manuscript content.
+- **Catalog.** The library index of approved releases; it links to immutable assets and does not mirror manuscript content.
 - **Checksum.** A hash of an artifact used to detect a change in its bytes; equality is not editorial approval.
 - **Content profile.** A declared set of required chapter and section elements, version 1.0.0 in this book.
 - **Cross-reference.** An explicit pointer to a labelled section, figure, table or other element.
