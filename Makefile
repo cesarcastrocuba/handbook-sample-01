@@ -1,7 +1,7 @@
 .PHONY: check test validate-book full build
 
 PYTHON ?= python3
-TOOLKIT ?= handbook-toolkit
+TOOLKIT ?= handbookforge
 COMMIT ?= $(shell git rev-parse HEAD)
 OUTPUT ?= ../dist
 BUILD_FLAGS ?=
@@ -31,7 +31,7 @@ full: check
 	trap 'exit 130' INT; \
 	trap 'exit 143' TERM; \
 	profile="$$dir/profile.yaml"; \
-	$(PYTHON) -c 'import yaml; from handbook_toolkit.profile_resources import load_profile; book = yaml.safe_load(open("book.yaml")); print(yaml.safe_dump(load_profile(book["profile"]["id"], book["profile"]["version"]), sort_keys=False))' > "$$profile"; \
+	$(PYTHON) -c 'import yaml; from handbookforge.profile_resources import load_profile; book = yaml.safe_load(open("book.yaml")); print(yaml.safe_dump(load_profile(book["profile"]["id"], book["profile"]["version"]), sort_keys=False))' > "$$profile"; \
 	for file in manuscript/chapters/*.qmd manuscript/appendices/*.qmd; do \
 		$(TOOLKIT) validate-manuscript "$$file" --mode chapter --profile "$$profile"; \
 	done
