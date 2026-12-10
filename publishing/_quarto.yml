@@ -1,9 +1,9 @@
 # Book-side Quarto configuration.
 #
-# This file is consumed by the Hub build in an isolated staged workspace.
-# It is not rendered directly from the repository root: the Hub generates
+# This file is consumed by the HandbookForge build in an isolated staged workspace.
+# It is not rendered directly from the repository root: the HandbookForge toolkit generates
 # index.qmd and chapter wrappers from book.yaml and manuscript/book.yml.
-# Package, manifest and checksum logic intentionally live in the Hub toolkit.
+# Package, manifest and checksum logic intentionally live in the HandbookForge toolkit.
 project:
   type: book
   output-dir: _output
@@ -18,8 +18,8 @@ book:
   repo-actions: [issue]
   navbar:
     right:
-      - text: "Handbook Hub"
-        href: "https://cesarcastrocuba.github.io/handbooks-hub/"
+      - text: "HandbookForge"
+        href: "https://cesarcastrocuba.github.io/handbookforge/"
       - text: "Source"
         href: "https://github.com/cesarcastrocuba/handbook-sample-01/tree/main/manuscript"
       - text: "Downloads"

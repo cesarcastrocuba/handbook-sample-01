@@ -18,6 +18,7 @@ Gate state is machine-readable in [`docs/editorial/gates.json`](docs/editorial/g
 
 ## Current state
 
+- `v0.7.0` is prepared (`DEC-043`): toolkit `0.25.0` from HandbookForge. The handbook becomes HandbookForge's example (its Examples page) and leaves the Handbook Hub library catalog (hub `HUB-DEC-066`); the navbar links to the HandbookForge site. Its tag needs the Owner's approval after the desktop Word check of the CI-built DOCX.
 - `v0.6.10` is prepared (`DEC-042`): toolkit `0.23.1` (GitHub edition contents as bullets) and the lifecycle figure on a white background. The Owner approved its release on 2026-12-09 (hub `HUB-DEC-065`).
 - `v0.6.9` was prepared (`DEC-041`): toolkit `0.23.0`, whose release workflow also publishes the GitHub edition on the `read` branch. The Owner approved its tag on 2026-12-09 (hub `HUB-DEC-063`).
 - `v0.6.8` is published as the current edition (run `47579418490` from `7491325`, hub catalog PR 229), after the Owner's desktop Word check and tag approval on 2026-12-05. It keeps toolkit `0.22.1` and makes the Document Control subsections level-2 headings, so the heading outline skips no level (`DEC-040`).
@@ -40,8 +41,8 @@ Gate state is machine-readable in [`docs/editorial/gates.json`](docs/editorial/g
 - `v0.2.3` was withdrawn on 2026-11-10; its release page and assets were deleted and its tag stays at `7b835a5` (`DEC-019`).
 - `v0.2.1` is superseded. Its release page and assets were deleted on 2026-11-09 and its tag stays, under hub decision `HUB-DEC-023`.
 - Earlier editions `v0.1.0` to `v0.2.0` had their release pages and assets withdrawn; their tags stay (`DEC-016`).
-- Reading site: <https://cesarcastrocuba.github.io/handbook-sample-01/>. The hub catalog is updated to a new release through a separate hub pull request.
-- Toolkit `0.23.1` pinned at hub release merge `e2c99eb` (`HUB-DEC-065`), commit `e2c99eb8d891a8e533c3c5cd3484c66f3777b378`, with profile `1.1.0`, Quarto `1.11.9`, qpdf 11 or later and Inter in the PDF and Word editions.
+- Reading site: <https://cesarcastrocuba.github.io/handbook-sample-01/>. From 2026-12-10 the handbook is listed on the HandbookForge site's Examples page, not in the library catalog.
+- Toolkit `0.25.0` pinned at HandbookForge `v0.25.0` (hub `HUB-DEC-066`), commit `16bac1c543f9f63ab7df528536e036298007f216`, with profile `1.1.0`, Quarto `1.11.9`, qpdf 11 or later and Inter in the PDF and Word editions.
 - `make full` passes for the descriptor, reading order, references and all chapters and appendices.
 - `main` is protected: changes arrive through a pull request with passing CI (`DEC-015`), and a branch must be up to date with `main` before merge (hub `HUB-DEC-026`).
 

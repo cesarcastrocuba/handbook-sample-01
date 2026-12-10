@@ -1,6 +1,6 @@
 # Handbook Authoring and Publishing
 
-A sample handbook that demonstrates how to plan, write, review and publish a maintainable technical handbook. It is the reference book for the handbook platform and is written in public so the workflow itself can be inspected.
+A sample handbook that demonstrates how to plan, write, review and publish a maintainable technical handbook. It is the reference book and working example of [HandbookForge](https://cesarcastrocuba.github.io/handbookforge/examples.html), the toolkit, profile and template behind the handbooks, and is written in public so the workflow itself can be inspected.
 
 **Published handbook.** Read it at <https://cesarcastrocuba.github.io/handbook-sample-01/> read it on GitHub as Markdown with its figures on the [`read` branch](https://github.com/cesarcastrocuba/handbook-sample-01/tree/read) (from edition 0.6.9), or download it from [Releases](https://github.com/cesarcastrocuba/handbook-sample-01/releases). Current release state is in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
@@ -37,7 +37,7 @@ Gate 3 is an approval of written work and authorizes expansion. The draft now co
 
 Readers of the handbook need no local tools. This quickstart is only for people who want to write, review or verify the repository.
 
-You need Git, Python 3.11 or newer, and pip/venv. A hub checkout is **not** needed: `requirements.txt` installs the pinned toolkit directly from the public hub as a normal package.
+You need Git, Python 3.11 or newer, and pip/venv. A HandbookForge checkout is **not** needed: `requirements.txt` installs the pinned toolkit directly from the public HandbookForge repository as a normal package.
 
 The reviewed setup is available on `main`.
 
@@ -69,7 +69,7 @@ handbook-toolkit validate-book book.yaml
 
 `make full` runs the fast checks, full descriptor/reading-order validation, cross-reference validation and chapter-profile validation for all eight chapters and the three appendices. It does not build artifacts.
 
-Artifact builds use the pinned `handbook-toolkit` `0.23.1`, standard profile `1.1.0`, Quarto `1.11.9` and qpdf 11 or later. A build writes the seven-file release directory outside the repository (HTML ZIP, Markdown edition, PDF, DOCX, source ZIP, manifest and checksums); artifacts are never committed. The command, release workflow, verification steps and known renderer limits are in [`docs/build/pipeline-spec.md`](docs/build/pipeline-spec.md). Full prerequisites and troubleshooting are in [`docs/setup.md`](docs/setup.md).
+Artifact builds use the pinned `handbook-toolkit` `0.25.0` (HandbookForge), standard profile `1.1.0`, Quarto `1.11.9` and qpdf 11 or later. A build writes the seven-file release directory outside the repository (HTML ZIP, Markdown edition, PDF, DOCX, source ZIP, manifest and checksums); artifacts are never committed. The command, release workflow, verification steps and known renderer limits are in [`docs/build/pipeline-spec.md`](docs/build/pipeline-spec.md). Full prerequisites and troubleshooting are in [`docs/setup.md`](docs/setup.md).
 
 ## Workflow
 

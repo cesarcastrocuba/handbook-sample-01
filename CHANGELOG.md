@@ -4,6 +4,14 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-10
+
+### Changed
+
+- Pin toolkit `0.25.0` from HandbookForge (`16bac1c`; hub `HUB-DEC-066`) under `DEC-043`: the toolkit moved from the hub to HandbookForge.
+- The handbook becomes HandbookForge's example: the navbar links to the HandbookForge site instead of the library, the README and setup notes point to HandbookForge, and it leaves the Handbook Hub catalog.
+- Manuscript wording: the glossary's Catalog entry names the library index, and Chapter 7's example pins a HandbookForge commit; Document Control gains the `0.7.0` row.
+
 ## [0.6.10] - 2026-12-09
 
 ### Changed
