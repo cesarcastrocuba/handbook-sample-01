@@ -79,7 +79,7 @@ jobs:
       - name: Build the edition preview for review
         run: |
           VERSION="$(python -c 'import yaml; print(yaml.safe_load(open("publishing/metadata.yaml"))["version"])')"
-          handbook-toolkit build-book \
+          handbookforge build-book \
             --repo "$GITHUB_WORKSPACE" \
             --commit "$GITHUB_SHA" \
             --output "$RUNNER_TEMP/edition-preview" \

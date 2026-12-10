@@ -18,9 +18,9 @@ class ReleaseWorkflowTests(unittest.TestCase):
         self.assertIs(checkout['with']['persist-credentials'], False)
         install = next(step for step in verify['steps'] if 'pip install' in step.get('run', ''))
         self.assertIn('-r requirements.txt', install['run'])
-        check = next(step for step in verify['steps'] if 'handbook_toolkit.site_check' in step.get('run', ''))
+        check = next(step for step in verify['steps'] if 'handbookforge.site_check' in step.get('run', ''))
         self.assertEqual(check['env']['PAGE_URL'], '${{ needs.deploy.outputs.page_url }}')
-        self.assertEqual(check['run'], 'python3 -m handbook_toolkit.site_check "$PAGE_URL"')
+        self.assertEqual(check['run'], 'python3 -m handbookforge.site_check "$PAGE_URL"')
 
     def test_release_reads_the_star_count_before_the_build(self):
         jobs = yaml.safe_load((ROOT / '.github/workflows/release.yml').read_text())['jobs']
@@ -39,7 +39,7 @@ class ReleaseWorkflowTests(unittest.TestCase):
         self.assertEqual(workflow['permissions'], {'contents': 'read'})
         steps = workflow['jobs']['check']['steps']
         self.assertTrue(any(step.get('run') == 'make full' for step in steps))
-        build = next(step['run'] for step in steps if 'handbook-toolkit build-book' in step.get('run', ''))
+        build = next(step['run'] for step in steps if 'handbookforge build-book' in step.get('run', ''))
         self.assertIn('--preview', build)
         self.assertIn('--require-page-numbers', build)
         self.assertIn('--version "$VERSION-preview"', build)

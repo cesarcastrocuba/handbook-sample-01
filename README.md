@@ -62,14 +62,14 @@ If `make` is unavailable, run the same fast checks directly:
 ```sh
 python -B -m unittest discover -s scripts/tests -p 'test_*.py'
 python -B scripts/check_repo.py
-handbook-toolkit validate-book book.yaml
+handbookforge validate-book book.yaml
 ```
 
 `make check` covers gate-policy tests, repository consistency and the fast `validate-book` descriptor check. It does not validate chapter content or profile conformance.
 
 `make full` runs the fast checks, full descriptor/reading-order validation, cross-reference validation and chapter-profile validation for all eight chapters and the three appendices. It does not build artifacts.
 
-Artifact builds use the pinned `handbook-toolkit` `0.25.0` (HandbookForge), standard profile `1.1.0`, Quarto `1.11.9` and qpdf 11 or later. A build writes the seven-file release directory outside the repository (HTML ZIP, Markdown edition, PDF, DOCX, source ZIP, manifest and checksums); artifacts are never committed. The command, release workflow, verification steps and known renderer limits are in [`docs/build/pipeline-spec.md`](docs/build/pipeline-spec.md). Full prerequisites and troubleshooting are in [`docs/setup.md`](docs/setup.md).
+Artifact builds use the pinned `handbookforge` `0.26.0` (HandbookForge), standard profile `1.1.0`, Quarto `1.11.9` and qpdf 11 or later. A build writes the seven-file release directory outside the repository (HTML ZIP, Markdown edition, PDF, DOCX, source ZIP, manifest and checksums); artifacts are never committed. The command, release workflow, verification steps and known renderer limits are in [`docs/build/pipeline-spec.md`](docs/build/pipeline-spec.md). Full prerequisites and troubleshooting are in [`docs/setup.md`](docs/setup.md).
 
 ## Workflow
 

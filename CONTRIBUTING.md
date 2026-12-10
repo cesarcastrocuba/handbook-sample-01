@@ -56,10 +56,10 @@ python3 -m venv ../review-venv
 Run the full check with the Makefile variables pointing at that environment:
 
 ```sh
-make full PYTHON=../review-venv/bin/python TOOLKIT=../review-venv/bin/handbook-toolkit
+make full PYTHON=../review-venv/bin/python TOOLKIT=../review-venv/bin/handbookforge
 ```
 
-Alternatively, put the environment on `PATH`; the Makefile then resolves both `python3` and `handbook-toolkit` from it:
+Alternatively, put the environment on `PATH`; the Makefile then resolves both `python3` and `handbookforge` from it:
 
 ```sh
 PATH="../review-venv/bin:$PATH" make full
