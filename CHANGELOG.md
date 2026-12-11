@@ -4,6 +4,10 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ## [Unreleased]
 
+### Changed
+
+- `hygiene.yml` and `content.yml` pin CoreForge `0.11.0`: the workflow lint job checks the technical stack (CoreForge `CF-DEC-007`).
+
 ## [0.7.0] - 2026-12-10
 
 ### Changed
