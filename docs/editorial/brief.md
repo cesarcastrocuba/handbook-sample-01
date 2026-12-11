@@ -22,7 +22,7 @@ This book is a practical, vendor-neutral guide to authoring and publishing a mai
 
 ## 3. Reader and reader promise
 
-**Primary readers**
+**Primary readers:**
 
 - anyone who wants to write a useful, trustworthy technical handbook, initially focused on technology and software;
 - practitioners sharing knowledge about software development, operations, architecture, security, data or other technical subjects;
@@ -32,7 +32,7 @@ This book is a practical, vendor-neutral guide to authoring and publishing a mai
 
 Readers need knowledge of the subject they want to explain, but no architecture role, editorial background or prior experience with the publishing toolchain is required. Writing principles are broadly reusable; the initial examples and publishing workflow focus on technology and software.
 
-**After reading, the reader can**
+**After reading, the reader can:**
 
 1. decide whether a handbook is the right artifact and who it serves;
 2. write an editorial brief and outline that constrain the work;
@@ -45,7 +45,7 @@ Readers need knowledge of the subject they want to explain, but no architecture 
 
 ## 4. Scope
 
-**In scope**
+**In scope:**
 
 - the editorial contract: audience, promise, scope, non-goals and ownership;
 - section profiles and justified exceptions;
@@ -54,7 +54,7 @@ Readers need knowledge of the subject they want to explain, but no architecture 
 - reproducible build, artifact verification, release and catalog integration;
 - contribution, versioning, errata and retirement.
 
-**Out of scope**
+**Out of scope:**
 
 - product comparisons or recommendations for authoring tools;
 - an exhaustive grammar or house-style manual;
@@ -129,7 +129,7 @@ Gate 3 is an approval of written work, not a precondition for writing it. Gates 
 
 ## 11. Assumptions and open questions
 
-**Assumptions**
+**Assumptions:**
 
 - The pinned `handbook-toolkit` `0.22.1` is installed from the public hub release merge `e6b83b6` (tag `toolkit-v0.22.1` approved by the Owner) recorded in `requirements.txt`; manuscript, reference and artifact validation are available.
 - The content profile is aligned with hub `standard` `1.1.0`, which preserves the approved `0.2.0` rules and is packaged on hub `main` at `e6b83b6`.
@@ -137,7 +137,7 @@ Gate 3 is an approval of written work, not a precondition for writing it. Gates 
 - English is the publication language.
 - The owner confirmed the public attribution on 2026-11-09 (`DEC-017`).
 
-**Remaining owner item before release**
+**Remaining owner item before release:**
 
 No attribution question remains: the owner confirmed Franz César Castro Cuba as author and copyright holder on 2026-11-09 (`DEC-017`).
 

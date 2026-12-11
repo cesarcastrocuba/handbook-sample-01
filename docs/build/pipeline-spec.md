@@ -17,14 +17,14 @@ This document defines the book-side contract and the Hub-side build and release 
 
 ## 1. Ownership boundary
 
-**Book repository owns**
+**Book repository owns:**
 
 - `publishing/_quarto.yml`: book metadata, format selection and theme.
 - `manuscript/` sources, `manuscript/book.yml` reading order and `book.yaml` descriptor.
 - The manual release workflow that invokes the pinned toolkit.
 - Any book-specific style or reference document added later.
 
-**Hub toolkit owns**
+**Hub toolkit owns:**
 
 - staging a temporary build workspace from the exact commit;
 - generating `index.qmd`, chapter wrappers and explicit table captions;
