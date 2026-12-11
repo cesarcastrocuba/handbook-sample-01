@@ -6,6 +6,10 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ### Changed
 
+- Shared stack (CoreForge `CF-DEC-008`, `CF-DEC-009`): Python 3.14, CoreForge 0.12.1 and the
+  forge releases of CoreForge's registry; `CONTRIBUTING.md` carries the generated stack block
+  (`coreforge stack-docs --write`) that the hygiene check verifies; Dependabot leaves forge pins
+  to the alignment pull requests.
 - `hygiene.yml` and `content.yml` pin CoreForge `0.11.0`: the workflow lint job checks the technical stack (CoreForge `CF-DEC-007`).
 
 ## [0.7.0] - 2026-12-10
