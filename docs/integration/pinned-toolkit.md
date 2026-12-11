@@ -4,8 +4,8 @@
 | --- | --- |
 | Status | Current — toolkit pin below |
 | Toolkit source | `https://github.com/cesarcastrocuba/handbookforge.git` (HandbookForge; the toolkit lived in `handbooks-hub` up to 0.23.1) |
-| Full commit SHA | `5a0bf66d2d4b816c921b22303273d69a1a5dd50d` (HandbookForge tag `v0.26.0`; package `handbookforge`, HF-DEC-002) |
-| Toolkit version | `0.26.0` |
+| Full commit SHA | `edcdb42da2e83fbe219adaa43e76f60d91875c0c` (HandbookForge tag `v0.27.0`; package `handbookforge` since 0.26.0, HF-DEC-002) |
+| Toolkit version | `0.27.0` |
 | Install mode | Direct Git requirement, non-editable, from the repository root |
 | Profile reference | `standard` `1.1.0` — current packaged release; preserves the approved `0.2.0` rules |
 
@@ -20,7 +20,7 @@ No toolkit scripts, schemas or profile files are copied into this repository. In
 
 ## 2. Profile dependency
 
-`book.yaml` references `standard` `1.1.0`, the current approved and packaged profile. Toolkit `0.26.0` ships the `1.0.0` and `1.1.0` snapshots; `0.17.0` added the whole-word phone-table reading site and the per-page search and social metadata, `0.18.0` added the theme switch, search palette, sidebar with reading progress, phone bars, page transition and chapter headers, `0.19.0` writes the phone bars and sidebar into the HTML at build time, keeps them still during page transitions, and adds the one-column chapter header and the search palette on the shared scale, `0.20.0` adds the accessibility floor (contrast, text size, targets, keyboard), the offline HTML edition, one repository link with the star count and navbar icons, `0.21.0` keeps search highlights and excerpts in whole words, ends each page with less empty space, rounds phone tables without a band and opens the first sidebar section on the cover, and `0.22.1` starts reading at the Introduction, adds the phone section dots and keeps every section visible after a jump. Profile `1.1.0` keeps every approved `0.2.0` rule, relaxes the appendix and qualified-callout rules, and adds the explicit validation classification. Profiles remain installed toolkit resources; this book does not copy them.
+`book.yaml` references `standard` `1.1.0`, the current approved and packaged profile. Toolkit `0.27.0` ships the `1.0.0` and `1.1.0` snapshots; `0.17.0` added the whole-word phone-table reading site and the per-page search and social metadata, `0.18.0` added the theme switch, search palette, sidebar with reading progress, phone bars, page transition and chapter headers, `0.19.0` writes the phone bars and sidebar into the HTML at build time, keeps them still during page transitions, and adds the one-column chapter header and the search palette on the shared scale, `0.20.0` adds the accessibility floor (contrast, text size, targets, keyboard), the offline HTML edition, one repository link with the star count and navbar icons, `0.21.0` keeps search highlights and excerpts in whole words, ends each page with less empty space, rounds phone tables without a band and opens the first sidebar section on the cover, and `0.22.1` starts reading at the Introduction, adds the phone section dots and keeps every section visible after a jump. Profile `1.1.0` keeps every approved `0.2.0` rule, relaxes the appendix and qualified-callout rules, and adds the explicit validation classification. Profiles remain installed toolkit resources; this book does not copy them.
 
 The installed toolkit comes from the commit above and provides `build-book` with staged render resources, the Markdown edition, manifest and checksum verification. It writes publication manifest schema `1.1`, which lists five artifacts (`html`, `pdf`, `docx`, `markdown`, `source`); schema `1.0` with four artifacts stays valid for earlier releases. This book is `status: active`.
 
