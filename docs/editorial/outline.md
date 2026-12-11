@@ -48,7 +48,7 @@ All chapters also carry the required Worked Example, Review Checklist and Furthe
 
 **Purpose.** Show that handbook quality is an editorial and ownership problem before it is a tooling problem.
 
-**Sections**
+**Sections:**
 
 - 1.1 What a handbook is for, and when another artifact is a better fit.
 - 1.2 Four failure modes: orphaned drafts, unbounded scope, missing ownership, unverifiable claims.
@@ -60,7 +60,7 @@ All chapters also carry the required Worked Example, Review Checklist and Furthe
 
 **Purpose.** Turn an intention to write into a bounded, approved contract that later work can be judged against.
 
-**Sections**
+**Sections:**
 
 - 2.1 Reader, promise and non-goals.
 - 2.2 The brief as a decision record. **Pilot candidate.**
@@ -72,7 +72,7 @@ All chapters also carry the required Worked Example, Review Checklist and Furthe
 
 **Purpose.** Make sections consistent without forcing every section into the same template.
 
-**Sections**
+**Sections:**
 
 - 3.1 The standard section profile and why each element exists.
 - 3.2 Declaring exceptions without losing consistency.
@@ -86,7 +86,7 @@ All chapters also carry the required Worked Example, Review Checklist and Furthe
 
 **Purpose.** Build a traceable path from a claim to a source, and make uncertainty visible.
 
-**Sections**
+**Sections:**
 
 - 4.1 Source hierarchy: primary sources, standards, practitioner accounts and internal evidence.
 - 4.2 Claims, citations and assumptions.
@@ -98,7 +98,7 @@ All chapters also carry the required Worked Example, Review Checklist and Furthe
 
 **Purpose.** Convert research into a section that teaches a decision and survives review.
 
-**Sections**
+**Sections:**
 
 - 5.1 Definition, purpose and what the section includes.
 - 5.2 Worked examples and common pitfalls.
@@ -110,7 +110,7 @@ All chapters also carry the required Worked Example, Review Checklist and Furthe
 
 **Purpose.** Replace "looks good to me" with an independent verdict tied to an exact commit.
 
-**Sections**
+**Sections:**
 
 - 6.1 Separation of duties and the limits of self-review.
 - 6.2 Finding severity and merge-blocking verdicts.
@@ -124,7 +124,7 @@ All chapters also carry the required Worked Example, Review Checklist and Furthe
 
 **Purpose.** Make publication repeatable and make the published artifact verifiably the reviewed one.
 
-**Sections**
+**Sections:**
 
 - 7.1 Pin the toolchain and declare the source of truth.
 - 7.2 Build once, verify deterministically, record a manifest and checksums.
@@ -136,7 +136,7 @@ All chapters also carry the required Worked Example, Review Checklist and Furthe
 
 **Purpose.** Keep the handbook trustworthy after the first release.
 
-**Sections**
+**Sections:**
 
 - 8.1 Community contributions and scoped review.
 - 8.2 Versioning, errata and deprecation.
@@ -162,14 +162,14 @@ Appendix A may reproduce the templates used in the book. It must not reproduce t
 
 **Candidate:** Chapter 2, section 2.2, *The Brief as a Decision Record*.
 
-**Why this section**
+**Why this section:**
 
 - It exercises the full content profile, including Definition, Purpose, What it includes, Why it is needed, Example, Common Pitfall, Decision & Trade-off, Checklist and Further Reading.
 - It tests the gate process at the smallest useful unit before chapter expansion.
 - It produces a reusable artifact, the brief template, that later chapters depend on.
 - Its quality can be judged without a build pipeline, which is not yet available.
 
-**Scope**
+**Scope:**
 
 - 1,200–1,800 words.
 - One worked example of a brief decision.
@@ -177,7 +177,7 @@ Appendix A may reproduce the templates used in the book. It must not reproduce t
 - At most one diagram; none is currently planned.
 - Explicit cross-references to 2.1 and 2.3, without linking every term.
 
-**Approval criteria**
+**Approval criteria:**
 
 1. Every profile element is present, or an exception is declared with a reason.
 2. The section states what a brief decides, not merely what it contains.

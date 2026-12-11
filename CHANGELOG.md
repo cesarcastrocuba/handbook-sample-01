@@ -174,7 +174,6 @@ Published 2026-11-13 by run `43342066827` from commit `3322411`. Built with hub 
 - DOCX gains Contents, page breaks, teal table headers, callout styles and a List of Tables field.
 - No manuscript content change.
 
-
 ## [0.2.7] - 2026-11-12
 
 Published 2026-11-12 by run `43290998984` from commit `49f2209`. Built with hub toolkit `0.7.0` at commit `e34ec02` (tag `toolkit-v0.7.0`).
