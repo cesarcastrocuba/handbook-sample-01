@@ -26,6 +26,9 @@ No role is tied to a named product, model or vendor. An agent may implement in o
 6. A different agent or person reviews the exact HEAD. Critical and Major findings block the merge; Minor and Optional findings are fixed or recorded as issues.
 7. The owner merges and, when a gate is reached, records the approval in `PROJECT_STATUS.md` and [`gates.json`](docs/editorial/gates.json).
 8. Never self-review, never merge your own change, and never publish or release without owner approval.
+9. Before writing a reference to another book, read that book's card and chapter summaries (linked
+   from the library's `llms.txt`) instead of the whole book; `make context` writes this book's own
+   into `_build/context/`.
 
 ## Editorial gates
 

@@ -6,6 +6,9 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ### Changed
 
+- `make context` writes the book card and chapter summaries into `_build/context/`, and AGENTS.md
+  step 9 asks agents to read another book's card and summaries before referencing it (template
+  1.22.0).
 - HandbookForge 0.30.0 (`971f562`): `make check` gains the `diagrams` step (nothing to check: the
   sample has no Graphviz sources); stack block follows.
 - Shared stack: CoreForge 0.13.1 (`8b214ad`, registry with DiagramForge 0.2.0) where pinned; the
