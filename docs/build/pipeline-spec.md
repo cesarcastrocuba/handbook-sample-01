@@ -105,7 +105,7 @@ The build job:
 9. creates a GitHub Release at the recorded commit; `-rc.N` versions are marked pre-release and not latest;
 10. extracts `book-html.zip` and uploads the result as the Pages artifact.
 
-The deploy job uses `actions/deploy-pages` with the `github-pages` environment. The deployed HTML is extracted from the same ZIP bytes attached to the release; no second render occurs. Its `page_url` output feeds a dependent read-only `verify` job: checkout without persisted credentials, install the pinned toolkit, pass the URL through `PAGE_URL`, then run `python3 -m handbook_toolkit.site_check "$PAGE_URL"`. A missing local asset fails the release workflow.
+The deploy job uses `actions/deploy-pages` with the `github-pages` environment. The deployed HTML is extracted from the same ZIP bytes attached to the release; no second render occurs. Its `page_url` output feeds a dependent read-only `verify` job: checkout without persisted credentials, install the pinned toolkit, pass the URL through `PAGE_URL`, then run `python3 -m coreforge site-check "$PAGE_URL"` (CoreForge, installed with the toolkit). A missing local asset fails the release workflow.
 
 Pull-request `ci.yml` (job `Fast checks`) runs `make check`, the sample's editorial `make full`, the book-config syntax check, installs the pinned Quarto version and inspection tools, and builds the seven-file edition preview with `--preview --require-page-numbers`. The `edition-preview` artifact contains `book.docx` for the Owner's desktop Word check. It is not a release and does not deploy or create a tag; its version is derived from publication metadata with a `-preview` suffix.
 

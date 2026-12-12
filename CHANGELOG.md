@@ -6,6 +6,7 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ### Changed
 
+- Pins HandbookForge v0.33.0 (`86db879`) and CoreForge v0.15.0 (`7151176`); the release `verify` job runs `python3 -m coreforge site-check` (HandbookForge 0.32.0 removed its `site_check` forwarder, template 1.25.0).
 - Pins HandbookForge v0.31.0 (`f354fc8`) and CoreForge v0.14.0 (`52c4c12`); the CONTRIBUTING stack table is regenerated.
 - `make context` writes the book card and chapter summaries into `_build/context/`, and AGENTS.md
   step 9 asks agents to read another book's card and summaries before referencing it (template
