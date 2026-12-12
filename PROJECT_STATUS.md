@@ -18,7 +18,8 @@ Gate state is machine-readable in [`docs/editorial/gates.json`](docs/editorial/g
 
 ## Current state
 
-- `v0.7.0` is prepared (`DEC-043`): toolkit `0.25.0` from HandbookForge. The handbook becomes HandbookForge's example (its Examples page) and leaves the Handbook Hub library catalog (hub `HUB-DEC-066`); the navbar links to the HandbookForge site. Its tag needs the Owner's approval after the desktop Word check of the CI-built DOCX.
+- `main` pins HandbookForge `0.34.0` (`21db683`) and CoreForge `0.16.0`; no edition has been released since `v0.7.0`.
+- `v0.7.0` is published (`DEC-043`): toolkit `0.25.0` from HandbookForge. The handbook becomes HandbookForge's example (its Examples page) and leaves the Handbook Hub library catalog (hub `HUB-DEC-066`); the navbar links to the HandbookForge site. Released on 2026-12-10.
 - `v0.6.10` is prepared (`DEC-042`): toolkit `0.23.1` (GitHub edition contents as bullets) and the lifecycle figure on a white background. The Owner approved its release on 2026-12-09 (hub `HUB-DEC-065`).
 - `v0.6.9` was prepared (`DEC-041`): toolkit `0.23.0`, whose release workflow also publishes the GitHub edition on the `read` branch. The Owner approved its tag on 2026-12-09 (hub `HUB-DEC-063`).
 - `v0.6.8` is published as the current edition (run `47579418490` from `7491325`, hub catalog PR 229), after the Owner's desktop Word check and tag approval on 2026-12-05. It keeps toolkit `0.22.1` and makes the Document Control subsections level-2 headings, so the heading outline skips no level (`DEC-040`).
