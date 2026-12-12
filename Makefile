@@ -1,4 +1,4 @@
-.PHONY: check test validate-book full build
+.PHONY: check test validate-book full build context
 
 PYTHON ?= python3
 TOOLKIT ?= handbookforge
@@ -42,3 +42,8 @@ full: check
 # artifact build is always explicit.
 build: check
 	$(TOOLKIT) build-book --repo . --commit $(COMMIT) --output $(OUTPUT) --mode chapter $(BUILD_FLAGS)
+
+# Book card and chapter summaries in _build/context (ignored by Git): read them, and the other
+# books' cards in the library's llms.txt, before writing a cross-book reference.
+context:
+	$(TOOLKIT) --root . context book
