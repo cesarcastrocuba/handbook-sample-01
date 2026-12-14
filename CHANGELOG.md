@@ -6,6 +6,9 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ### Changed
 
+- CoreForge v0.18.0 and the documentation checks (`PLAT-DEC-008`): the hygiene "Documentation"
+  job (report-only for a week), `doc-currency.toml`, generated versions, links and test blocks in
+  `CONTRIBUTING.md` and a Documentation line in the pull request template.
 - Pins CoreForge v0.17.0 (`5e2e9eb`); no new edition.
 - Pins HandbookForge v0.34.0 (`21db683`) and CoreForge v0.16.0; no new edition.
 - Pins HandbookForge v0.33.0 (`86db879`) and CoreForge v0.15.0 (`7151176`); the release `verify` job runs `python3 -m coreforge site-check` (HandbookForge 0.32.0 removed its `site_check` forwarder, template 1.25.0).
