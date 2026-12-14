@@ -1,12 +1,9 @@
 # Changelog
 
-- Pins CoreForge v0.17.0 (`5e2e9eb`); no new edition.
 All notable changes to this sample handbook are recorded here. The format follows Keep a Changelog; versions follow semantic versioning once releases begin.
 
-- Pins CoreForge v0.17.0 (`5e2e9eb`); no new edition.
 ## [Unreleased]
 
-- Pins CoreForge v0.17.0 (`5e2e9eb`); no new edition.
 ### Changed
 
 - Pins CoreForge v0.17.0 (`5e2e9eb`); no new edition.
