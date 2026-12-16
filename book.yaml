@@ -1,7 +1,7 @@
 # Book descriptor. This file does not approve a gate or a profile.
 #
-# Toolkit source: HandbookForge v0.35.0, full SHA
-# 43e91734702d031c4ccf0d7244c130d12af70434, installed from requirements.txt.
+# Toolkit source: HandbookForge v0.36.0, full SHA
+# bb6df58789a92679349285ff54b5698e2a9d1516, installed from requirements.txt.
 #
 # Profile source: standard 1.1.0 is approved and packaged in HandbookForge at the
 # same commit. It preserves the approved 0.2.0 rules, relaxes the appendix and
@@ -16,7 +16,7 @@ profile:
   id: standard
   version: "1.1.0"
 
-toolkit: "0.35.0"
+toolkit: "0.36.0"
 
 license:
   content: CC-BY-SA-4.0
