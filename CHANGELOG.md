@@ -6,6 +6,7 @@ All notable changes to this sample handbook are recorded here. The format follow
 
 ### Changed
 
+- Pins HandbookForge v0.36.0 (`bb6df58`, DesignForge 0.9.1, CoreForge 0.19.0 unchanged); `book.yaml` toolkit `0.36.0`. The web edition's home page opens with the shared full-width hero (title, subtitle, author, edition, licence, Start reading and downloads) and one card per part; chapters, PDF and Word unchanged.
 - Pins HandbookForge v0.35.0 (`43e9173`, on CoreForge 0.19.0, whose package ships `coreforge.site.HeadTag` again); `book.yaml` toolkit `0.35.0`. Fresh installs of 0.34.0 could fail at import.
 - Pins CoreForge v0.19.0 (`c4ab4f0`: security tests, blocking architecture and coverage checks, `PLAT-DEC-007`) where used; the generated blocks are refreshed.
 - CoreForge v0.18.0 and the documentation checks (`PLAT-DEC-008`): the hygiene "Documentation"
