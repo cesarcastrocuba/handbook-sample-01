@@ -76,6 +76,8 @@ jobs:
         run: |
           sudo apt-get install -y --no-install-recommends poppler-utils libreoffice-writer
 
+      # Release mode, exactly as release.yml builds a release (no --preview): a change that would
+      # break the release or its reading site fails here, before the merge (CoreForge CF-DEC-015).
       - name: Build the edition preview for review
         run: |
           VERSION="$(python -c 'import yaml; print(yaml.safe_load(open("publishing/metadata.yaml"))["version"])')"
@@ -83,9 +85,10 @@ jobs:
             --repo "$GITHUB_WORKSPACE" \
             --commit "$GITHUB_SHA" \
             --output "$RUNNER_TEMP/edition-preview" \
-            --version "$VERSION-preview" \
-            --preview \
-            --require-page-numbers
+            --version "$VERSION" \
+            --quarto "$(command -v quarto)" \
+            --require-page-numbers \
+            --github-edition "$RUNNER_TEMP/github-edition"
 
       - name: Upload the edition preview
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
