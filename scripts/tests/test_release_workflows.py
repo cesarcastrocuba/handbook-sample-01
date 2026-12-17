@@ -34,15 +34,17 @@ class ReleaseWorkflowTests(unittest.TestCase):
             names.index('Build the release once'),
         )
 
-    def test_ci_builds_and_uploads_a_non_release_preview(self):
+    def test_ci_builds_and_uploads_a_release_mode_preview(self):
+        # CoreForge CF-DEC-015: the pull request builds the edition as the release does.
         workflow = yaml.safe_load((ROOT / '.github/workflows/ci.yml').read_text())
         self.assertEqual(workflow['permissions'], {'contents': 'read'})
         steps = workflow['jobs']['check']['steps']
         self.assertTrue(any(step.get('run') == 'make full' for step in steps))
         build = next(step['run'] for step in steps if 'handbookforge build-book' in step.get('run', ''))
-        self.assertIn('--preview', build)
+        self.assertNotIn('--preview', build)
         self.assertIn('--require-page-numbers', build)
-        self.assertIn('--version "$VERSION-preview"', build)
+        self.assertIn('--github-edition', build)
+        self.assertIn('--version "$VERSION"', build)
         upload = next(step for step in steps if step.get('uses', '').startswith('actions/upload-artifact@'))
         self.assertEqual(upload['with']['path'], '${{ runner.temp }}/edition-preview')
         self.assertEqual(upload['with']['if-no-files-found'], 'error')

@@ -85,7 +85,7 @@ jobs:
             --repo "$GITHUB_WORKSPACE" \
             --commit "$GITHUB_SHA" \
             --output "$RUNNER_TEMP/edition-preview" \
-            --version "$VERSION-preview" \
+            --version "$VERSION" \
             --quarto "$(command -v quarto)" \
             --require-page-numbers \
             --github-edition "$RUNNER_TEMP/github-edition"
